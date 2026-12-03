@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>6-Month FDE Roadmap</title>
+<style>
+:root{--bg:#f2f5f1;--ink:#14231f;--mute:#4f625c;--teal:#0f5c54;--amber:#e3a928;--line:#c9d4ce;--card:#fff}
+@media(prefers-color-scheme:dark){:root{--bg:#101a17;--ink:#e6efeb;--mute:#9db0a9;--teal:#5fc4b6;--line:#2b3b36;--card:#17231f}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 "IBM Plex Sans",system-ui,sans-serif}
+main{max-width:860px;margin:0 auto;padding:0 20px 60px}
+h1,h2,h3{font-family:"Bricolage Grotesque","IBM Plex Sans",system-ui,sans-serif;line-height:1.15;margin:0}
+header{padding:56px 0 28px;border-bottom:3px solid var(--teal)}
+h1{font-size:clamp(2rem,6vw,3.2rem);font-weight:800;letter-spacing:-.02em}
+header p{color:var(--mute);margin:12px 0 0;max-width:60ch}
+h2{font-size:1.6rem;margin:48px 0 12px}
+h3{font-size:1.15rem;margin:28px 0 8px}
+p,li{max-width:68ch}
+.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:12px;margin:24px 0}
+.facts div{background:var(--card);border-left:4px solid var(--amber);padding:10px 14px;border-radius:2px}
+.facts b{display:block;font-size:.8rem;color:var(--mute);font-weight:500}
+.tw{overflow-x:auto;margin:10px 0}
+table{border-collapse:collapse;width:100%;background:var(--card);font-size:.93rem}
+th,td{text-align:left;padding:8px 12px;border-bottom:1px solid var(--line);vertical-align:top}
+th{background:var(--teal);color:#fff;font-weight:600}
+@media(prefers-color-scheme:dark){th{color:#0b1512}}
+.goal{color:var(--mute);font-style:italic}
+.deliv{border-left:4px solid var(--teal);background:var(--card);padding:8px 14px;margin:10px 0}
+pre{background:#12201c;color:#d8efe8;padding:14px;border-radius:4px;overflow-x:auto;font-size:.88rem;line-height:1.45}
+.month{background:var(--card);border:1px solid var(--line);padding:16px 20px;margin:16px 0;border-radius:4px}
+.month small{color:var(--teal);font-weight:600}
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:12px}
+.cols div{background:var(--card);padding:14px 16px;border-top:4px solid var(--teal)}
+.bar{height:12px;background:var(--line);border-radius:6px;overflow:hidden;margin:8px 0}
+.bar i{display:block;height:100%;width:0;background:var(--amber);transition:width .3s}
+#weeks{list-style:none;padding:0;columns:2 280px;gap:20px}
+#weeks li{break-inside:avoid;padding:4px 0}
+#weeks label{cursor:pointer}
+input[type=checkbox]{accent-color:var(--teal);margin-right:8px;width:16px;height:16px;vertical-align:-2px}
+a{color:var(--teal)}
+:focus-visible{outline:3px solid var(--amber);outline-offset:2px}
+.note{font-size:.88rem;color:var(--mute)}
+</style>
+</head>
+<body>
+<main>
+<header>
+<h1>Your 6-month FDE roadmap</h1>
+<p>A freelance-focused learning path, 2 hours a day. Learn by building solutions businesses will actually pay for, not by studying AI theory.</p>
+</header>
+
+<div class="facts">
+<div><b>Python</b>Basic knowledge</div>
+<div><b>AI / LLMs</b>Beginner</div>
+<div><b>Background</b>Developer</div>
+<div><b>Time</b>2 hours daily</div>
+<div><b>Career goal</b>Freelance AI solutions</div>
+</div>
+<p><strong>Target:</strong> by June 3, 2027, be able to independently build, deploy and sell practical AI automation solutions to clients.</p>
+
+<h2>1. Six-month strategy</h2>
+<p>Roughly 312 study hours: 2 hours × 6 days × 26 weeks. The plan is built around that realistic limit.</p>
+<div class="tw"><table>
+<tr><th>Month</th><th>Target</th></tr>
+<tr><td>December</td><td>Python + APIs</td></tr>
+<tr><td>January</td><td>LLM application development</td></tr>
+<tr><td>February</td><td>RAG systems</td></tr>
+<tr><td>March</td><td>AI automation agents</td></tr>
+<tr><td>April</td><td>Deployment and production</td></tr>
+<tr><td>May – June 3</td><td>Portfolio and freelance clients</td></tr>
+</table></div>
+
+<h2>2. Daily two-hour routine</h2>
+<p>Six days a week. Sunday is for rest, catch-up or a weekly progress review.</p>
+<div class="tw"><table>
+<tr><th>Duration</th><th>Activity</th></tr>
+<tr><td>25 min</td><td>Learn concepts</td></tr>
+<tr><td>55 min</td><td>Write code</td></tr>
+<tr><td>25 min</td><td>Build your project</td></tr>
+<tr><td>15 min</td><td>Notes, GitHub and revision</td></tr>
+</table></div>
+<p><strong>Rule:</strong> write code every day. Watching tutorials without implementing anything won't make you job-ready.</p>
+
+<h2>3. Day 1–30 schedule</h2>
+<p>December 4, 2026 – January 2, 2027. The first project is a <strong>Business Lead Management API</strong>, which later becomes part of an AI lead qualification and follow-up system you can demo to clients.</p>
+
+<h3>Week 1: Strengthen Python fundamentals</h3>
+<p class="goal">Become comfortable writing Python without depending on tutorials.</p>
+<div class="tw"><table>
+<tr><th>Day</th><th>Topic</th><th>Two-hour practical task</th></tr>
+<tr><td>1</td><td>Python setup</td><td>Install Python, VS Code, Git. Create your GitHub repository.</td></tr>
+<tr><td>2</td><td>Variables and data types</td><td>Practice strings, integers, floats, booleans and type conversion.</td></tr>
+<tr><td>3</td><td>Conditions and loops</td><td>Build a simple customer eligibility checker.</td></tr>
+<tr><td>4</td><td>Lists, tuples, sets</td><td>Store and manipulate customer records.</td></tr>
+<tr><td>5</td><td>Dictionaries</td><td>Create customer profiles using dictionaries.</td></tr>
+<tr><td>6</td><td>Functions</td><td>Write reusable functions for customer management.</td></tr>
+<tr><td>7</td><td>Weekly revision</td><td>Review Days 1–6 and solve 5 Python exercises.</td></tr>
+</table></div>
+<div class="deliv"><strong>Deliverable:</strong> a Python customer management program.</div>
+
+<h3>Week 2: Practical Python development</h3>
+<p class="goal">Learn how real applications are structured.</p>
+<div class="tw"><table>
+<tr><th>Day</th><th>Topic</th><th>Two-hour practical task</th></tr>
+<tr><td>8</td><td>OOP fundamentals</td><td>Create Customer and Lead classes.</td></tr>
+<tr><td>9</td><td>Inheritance</td><td>Create different lead types.</td></tr>
+<tr><td>10</td><td>Exception handling</td><td>Handle invalid customer data and errors.</td></tr>
+<tr><td>11</td><td>File handling</td><td>Read and write customer data using JSON.</td></tr>
+<tr><td>12</td><td>Modules and packages</td><td>Organize your application into separate files.</td></tr>
+<tr><td>13</td><td>Virtual environments</td><td>Create a virtual environment and install packages.</td></tr>
+<tr><td>14</td><td>Weekly project</td><td>Build a command-line lead management application.</td></tr>
+</table></div>
+<div class="deliv"><strong>Deliverable:</strong> an app that can create, update, search and delete leads.</div>
+
+<h3>Week 3: APIs and backend development</h3>
+<p class="goal">Learn how applications communicate with each other.</p>
+<div class="tw"><table>
+<tr><th>Day</th><th>Topic</th><th>Two-hour practical task</th></tr>
+<tr><td>15</td><td>HTTP fundamentals</td><td>Understand GET, POST, PUT, PATCH and DELETE.</td></tr>
+<tr><td>16</td><td>JSON and REST</td><td>Create and test sample API requests.</td></tr>
+<tr><td>17</td><td>FastAPI basics</td><td>Create your first FastAPI application.</td></tr>
+<tr><td>18</td><td>API endpoints</td><td>Build customer CRUD endpoints.</td></tr>
+<tr><td>19</td><td>Request validation</td><td>Use Pydantic models.</td></tr>
+<tr><td>20</td><td>API testing</td><td>Test endpoints using Postman.</td></tr>
+<tr><td>21</td><td>Weekly project</td><td>Complete a working customer REST API.</td></tr>
+</table></div>
+<div class="deliv"><strong>Deliverable:</strong> a functioning backend API.</div>
+
+<h3>Week 4: Databases and integration</h3>
+<p class="goal">Store business data and connect your backend to a database.</p>
+<div class="tw"><table>
+<tr><th>Day</th><th>Topic</th><th>Two-hour practical task</th></tr>
+<tr><td>22</td><td>SQL fundamentals</td><td>Practice SELECT, INSERT, UPDATE and DELETE.</td></tr>
+<tr><td>23</td><td>PostgreSQL</td><td>Install and create your first database.</td></tr>
+<tr><td>24</td><td>Database design</td><td>Design customers and leads tables.</td></tr>
+<tr><td>25</td><td>Python database integration</td><td>Connect FastAPI to PostgreSQL.</td></tr>
+<tr><td>26</td><td>CRUD with database</td><td>Save and retrieve leads through APIs.</td></tr>
+<tr><td>27</td><td>Authentication basics</td><td>Implement API authentication.</td></tr>
+<tr><td>28</td><td>Testing and debugging</td><td>Test error handling and edge cases.</td></tr>
+<tr><td>29</td><td>Project completion</td><td>Clean up code, write README and document APIs.</td></tr>
+<tr><td>30</td><td>Project demo</td><td>Record a demo and publish the project on GitHub.</td></tr>
+</table></div>
+<div class="deliv"><strong>Deliverable:</strong> a database-backed lead management API with documented endpoints and basic authentication.</div>
+
+<h2>4. First project architecture</h2>
+<pre>Business User
+     |
+     v
+FastAPI Backend
+     |
+     v
+Business Logic (Python)
+     |
+     v
+PostgreSQL Database
+     |
+     v
+Customer and Lead Records</pre>
+<p>By Day 30, you should be able to explain and demo this architecture to another developer or a business owner.</p>
+
+<h2>5. Months 2–6</h2>
+<div class="month"><h3>Month 2: Jan 3 – Feb 2 <small>LLM application developer</small></h3>
+<p>LLM fundamentals and tokens, OpenAI API, prompt engineering, system and user prompts, structured JSON outputs, function calling and tool use, streaming, token and API cost management.</p>
+<p><strong>Project: AI lead qualification assistant.</strong> Accept customer enquiries, extract requirements, classify leads as high, medium or low priority, generate personalized follow-up drafts and save results in PostgreSQL. Require human approval before sending messages.</p></div>
+
+<div class="month"><h3>Month 3: Feb 3 – Mar 2 <small>RAG engineer</small></h3>
+<p>Embeddings, vector databases, document loading and chunking, semantic search, RAG architecture, retrieval evaluation, hallucination reduction.</p>
+<p><strong>Project: AI knowledge assistant.</strong> A business uploads PDFs, policies, product catalogues and documentation. Customers ask questions and get answers grounded in those documents, with source references.</p></div>
+
+<div class="month"><h3>Month 4: Mar 3 – Apr 2 <small>AI automation engineer</small></h3>
+<p>AI agents, LangGraph, tool calling, multi-step workflows, API integrations, webhooks, workflow orchestration, human-in-the-loop approvals.</p>
+<p><strong>Project: AI business operations assistant.</strong> Example workflow:</p>
+<pre>New Customer Enquiry
+        |
+        v
+Extract Customer Details
+        |
+        v
+AI Qualification
+        |
+        v
+Check CRM Database
+        |
+        v
+Generate Follow-up
+        |
+        v
+Human Approval
+        |
+        v
+Send Email</pre></div>
+
+<div class="month"><h3>Month 5: Apr 3 – May 2 <small>Production AI engineer</small></h3>
+<p>Docker, AWS fundamentals, deployment, environment variables and secrets, CI/CD, logging and monitoring, API security, AI evaluation, latency and cost optimization.</p>
+<p><strong>Project:</strong> deploy your AI lead management system online with authentication, logging, monitoring and proper documentation.</p></div>
+
+<div class="month"><h3>Month 6: May 3 – Jun 3 <small>Freelance launch</small></h3>
+<p>Complete your portfolio, create a freelance service page, record demos, write technical case studies, prepare client discovery questions, contact potential clients, submit proposals and deliver a small pilot project.</p>
+<p><strong>Target:</strong> three polished projects and one integrated end-to-end solution.</p></div>
+
+<h2>6. Freelance business strategy</h2>
+<p>Don't market yourself as someone who simply builds chatbots. Market yourself as someone who <strong>automates business processes using AI</strong>. Three services to develop:</p>
+<div class="cols">
+<div><h3>AI Lead Automation</h3><p>For sales teams, agencies and real estate. Lead qualification, CRM integration, automated follow-up drafts.</p></div>
+<div><h3>Business Knowledge Assistant</h3><p>For companies with many internal documents. PDF question answering, knowledge base search, internal employee assistant.</p></div>
+<div><h3>AI Workflow Automation</h3><p>For small and medium businesses. Email automation, enquiry processing, database and API integrations.</p></div>
+</div>
+<h3>Where to find clients</h3>
+<p><a href="https://www.upwork.com/">Upwork</a> for freelance projects, <a href="https://www.fiverr.com/">Fiverr</a> for productized AI services, <a href="https://www.linkedin.com/">LinkedIn</a> to reach business owners and founders, and <a href="https://github.com/">GitHub</a> to showcase projects. Start outreach in Month 4, not Month 6.</p>
+<p>Weekly activity targets during the freelance launch: contact 10 relevant potential clients, publish one project demo, have two discovery conversations and send two tailored proposals. These are activity targets, not guaranteed results.</p>
+
+<h2>7. Learning resources</h2>
+<div class="tw"><table>
+<tr><th>Skill</th><th>Resource</th></tr>
+<tr><td>Python</td><td><a href="https://docs.python.org/3/tutorial/">Python tutorial</a></td></tr>
+<tr><td>FastAPI</td><td><a href="https://fastapi.tiangolo.com/">FastAPI</a></td></tr>
+<tr><td>SQL</td><td><a href="https://sqlbolt.com/">SQLBolt</a></td></tr>
+<tr><td>LLMs</td><td><a href="https://platform.openai.com/docs/">OpenAI docs</a></td></tr>
+<tr><td>RAG</td><td><a href="https://docs.langchain.com/">LangChain</a></td></tr>
+<tr><td>Agents</td><td><a href="https://docs.langchain.com/oss/python/langgraph/overview">LangGraph</a></td></tr>
+<tr><td>Docker</td><td><a href="https://docs.docker.com/get-started/">Docker</a></td></tr>
+<tr><td>Cloud</td><td><a href="https://skillbuilder.aws/">AWS Skill Builder</a></td></tr>
+</table></div>
+<p>Avoid learning multiple frameworks for the same task. Core stack: <strong>Python + FastAPI + PostgreSQL + an LLM API + Docker</strong>.</p>
+
+<h2>8. Weekly progress tracker</h2>
+<p id="count"><strong>0%</strong> · 0/26 weeks completed</p>
+<div class="bar"><i id="fill"></i></div>
+<ul id="weeks"></ul>
+<p class="note">Your ticks are kept in this browser if storage is available.</p>
+
+<h2>9. Your first assignment: Day 1</h2>
+<p><strong>December 4, 2026.</strong> Your only goal is to set up your development environment.</p>
+<div class="tw"><table>
+<tr><th>Time</th><th>Assignment</th></tr>
+<tr><td>0–20 min</td><td>Install Python</td></tr>
+<tr><td>20–40 min</td><td>Install VS Code and Python extension</td></tr>
+<tr><td>40–60 min</td><td>Install Git and configure GitHub</td></tr>
+<tr><td>60–90 min</td><td>Write your first Python program</td></tr>
+<tr><td>90–110 min</td><td>Create a GitHub repository</td></tr>
+<tr><td>110–120 min</td><td>Write notes about what you learned</td></tr>
+</table></div>
+<pre>customer_name = "ABC Technologies"
+business_problem = "Automate customer enquiries"
+print("Customer:", customer_name)
+print("Problem:", business_problem)
+print("My goal is to build an AI solution!")</pre>
+<p>First GitHub repository: <code>fde-journey</code></p>
+<p>Every week, have something working that you can show another person. You don't need to master every AI technology. You need to get very good at solving business problems with technology.</p>
+<p><strong>Let's build your FDE career one project at a time.</strong></p>
+</main>
+<script>
+const W=["Python fundamentals","Python application","REST API development","Database integration and GitHub project","LLM API integration","Prompt engineering","Function calling","AI lead assistant","Embeddings and vector databases","RAG implementation","RAG evaluation","Knowledge assistant","Agent fundamentals","LangGraph","External integrations","Business automation agent","Docker and cloud","Deployment","Monitoring and security","Production project","Portfolio","Case studies and demos","Client outreach","Discovery and proposals","Pilot project","Freelance launch"];
+let saved=[];
+try{saved=JSON.parse(localStorage.getItem("fde-weeks")||"[]")}catch(e){}
+const ul=document.getElementById("weeks");
+W.forEach((t,i)=>{
+  const li=document.createElement("li"),lb=document.createElement("label"),cb=document.createElement("input");
+  cb.type="checkbox";cb.checked=saved.includes(i);cb.addEventListener("change",update);
+  lb.append(cb,"Week "+(i+1)+": "+t);li.append(lb);ul.append(li);
+});
+function update(){
+  const boxes=[...ul.querySelectorAll("input")];
+  const done=boxes.map((b,i)=>b.checked?i:-1).filter(i=>i>=0);
+  const pct=Math.round(done.length/26*100);
+  document.getElementById("count").innerHTML="<strong>"+pct+"%</strong> · "+done.length+"/26 weeks completed";
+  document.getElementById("fill").style.width=pct+"%";
+  try{localStorage.setItem("fde-weeks",JSON.stringify(done))}catch(e){}
+}
+update();
+</script>
+</body>
+</html>
