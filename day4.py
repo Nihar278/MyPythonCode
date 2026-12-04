@@ -74,12 +74,7 @@ customer_cities.remove("Delhi")
 print(f" After removing Delhi: {customer_cities}")
 print(len(customer_cities))
 
-print("======================")
-print("Dictionaries")
-print("======================")
-################4. Dictionaries — storing key-value pairs
-##A dictionary is a collection which is unordered, changeable and indexed.
-##Dictionaries are written with curly brackets, and they have keys and values.
+print("========")
 customers = ["Rahul", "Priya", "Papali"]
 
 # Add new customers
